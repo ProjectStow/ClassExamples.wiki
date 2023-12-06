@@ -2,5 +2,5 @@
 
 Here you will find examples and help on using tools.
 
-- [Qt Creator](QtCreator)
+- [Qt Creator](Qt-Creator)
 - [CLion](Clion)
