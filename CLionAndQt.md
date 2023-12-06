@@ -12,3 +12,4 @@ If maybe be cleaner to use the following syntax .... if (NOT DEFINED CMAKE_PREFI
 
 The default CMAKE \_PREFIX_PATH may also be defined in the CLion Settings | Build, Execution, Deployment | CMake as follows
 
+![image](https://github.com/ProjectStow/ClassExamples/assets/1918660/c8a081f3-c484-4e84-994f-b6782bd73841)
