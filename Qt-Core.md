@@ -4,7 +4,9 @@
 
 # Qt Extensions
 
-- Properties
+- Properties - https://doc.qt.io/qt-6/properties.html
+- Object Model - https://doc.qt.io/qt-6/object.html
+- Signals and Slots - https://doc.qt.io/qt-6/signalsandslots.html
 
 # Debugging
 
