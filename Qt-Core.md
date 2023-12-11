@@ -4,4 +4,7 @@
 
 # Debugging
 
-- Debugging see https://doc.qt.io/qt-6/qdebug.html
+- Overview: https://doc.qt.io/qtcreator/creator-debugging.html
+- Views: https://doc.qt.io/qtcreator/creator-debug-mode.html
+- Breakpoints: https://doc.qt.io/qtcreator/creator-breakpoints-view.html
+- Debugging Output Stream see https://doc.qt.io/qt-6/qdebug.html
