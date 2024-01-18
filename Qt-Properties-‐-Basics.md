@@ -22,3 +22,17 @@ When binding a property directly to a member variable then the macro must includ
         ...
      private:
         QString m_text;
+
+
+
+The above example would allow read and write access to the member "text" via the property system, not directly to m_text.
+
+If not directly binding to a member variable (recommend) the the option "READ" is required and should be followed by the name of the accessor method to read the property. The READ accessor method must either return the type as specified in the macro or a const reference to the type.
+
+.... More to follow
+
+
+Related Topics
+* Signals and Slots
+* Bindable
+* Dynamic Properties
