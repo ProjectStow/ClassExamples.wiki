@@ -12,4 +12,13 @@ The generic form of the Macro is:
 >+    **name** is the name of the property.
 >+    **options** will be detailed at bit later. 
 
+Properties may either solely implemented as functions or as members optionally supported by functions.
 
+When binding a property directly to a member variable then the macro must include the "MEMBER" option followed by the member name as defined in the class. For example:
+
+
+        ...
+        Q_PROPERTY(QString text MEMBER m_text)
+        ...
+     private:
+        QString m_text;
