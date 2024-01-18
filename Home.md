@@ -9,5 +9,5 @@ Here you will find examples and help on using tools.
 - [Qt Core](Qt-Core)
 
 ## General Topics
-- [Internal and External State](Internal and External State)
+- [Internal and External State](https://github.com/ProjectStow/ClassExamples/wiki/Internal-and-External-State)
 
