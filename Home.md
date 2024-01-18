@@ -7,3 +7,6 @@ Here you will find examples and help on using tools.
 
 ## Frameworks
 - [Qt Core](Qt-Core)
+
+## General Topics
+- [Internal and External State](Internal and External State)
