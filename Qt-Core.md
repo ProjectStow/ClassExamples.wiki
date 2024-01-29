@@ -19,3 +19,4 @@
 - Overview: https://doc.qt.io/qt-6/qtest-overview.html
 - [How we are using Qt Test](How-we-are-using-Qt-Test)
 - [Updates to the CMakeList.txt](Updates-to-the-CMakeList.txt)
+- [Running Tests](Running-Tests)
