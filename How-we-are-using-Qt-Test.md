@@ -35,6 +35,7 @@ For example in the ZoSupportLib project, the class ZoTable would have a test cla
         QVERIFY2(columns == 4,"columnCount did not  return the correct size");
         table.addRow(list);
     }
-        #include "testZoTable.moc"
+    
+    #include "testZoTable.moc"
         
     QTEST_MAIN(testZoTable)
