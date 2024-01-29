@@ -6,16 +6,16 @@ As a convention we are putting the source code for these programs into a sub-dir
 
 Generally each class to be tested should have a corresponding test class in that directory, generally named the the prefix "test" and then the name of the class to test.
 
-For example in the ZoSupportLib project, the class ZoTable would have a test class called test/testZoTable.cpp. The following is basic in
+For example in the ZoSupportLib project, the class ZoTable would have a test class called test/testZoTable.cpp. The following is basic example
 
 
-    class testZoTable: public QObject
+    class testZoTable: **public QObject**
     {
-        Q_OBJECT
+        **Q_OBJECT**
     
-        private slots:
+        **private slots:**
     
-            [[maybe_unused]] void runTests();
+            **[[maybe_unused]] void runTests();**
 
     
     
@@ -28,7 +28,7 @@ For example in the ZoSupportLib project, the class ZoTable would have a test cla
 
         QVariantList list = {"1",2,"3","Column 4"};
         auto rows = table.addRow(list);
-        QVERIFY2(rows == 1,"addRow did not return the right number of rowCount");
+        **QVERIFY2(rows == 1,"addRow did not return the right number of rowCount");**
         rows = table.rows();
         QVERIFY2(rows == 1,"rowCount did not return the right number of rowCount");
         auto columns = table.columns() ;
@@ -36,6 +36,6 @@ For example in the ZoSupportLib project, the class ZoTable would have a test cla
         table.addRow(list);
     }
     
-    #include "testZoTable.moc"
+   ** #include "testZoTable.moc"**
         
-    QTEST_MAIN(testZoTable)
+    **QTEST_MAIN(testZoTable)**
