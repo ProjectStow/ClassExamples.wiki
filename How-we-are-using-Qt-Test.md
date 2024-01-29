@@ -9,13 +9,13 @@ Generally each class to be tested should have a corresponding test class in that
 For example in the ZoSupportLib project, the class ZoTable would have a test class called test/testZoTable.cpp. The following is basic example
 
 
-    class testZoTable: **public QObject**
+    class testZoTable: public QObject
     {
-        **Q_OBJECT**
+       Q_OBJECT
     
-        **private slots:**
+        private slots:
     
-            **[[maybe_unused]] void runTests();**
+            [[maybe_unused]] void runTests();
 
     
     
@@ -28,7 +28,7 @@ For example in the ZoSupportLib project, the class ZoTable would have a test cla
 
         QVariantList list = {"1",2,"3","Column 4"};
         auto rows = table.addRow(list);
-        **QVERIFY2(rows == 1,"addRow did not return the right number of rowCount");**
+        QVERIFY2(rows == 1,"addRow did not return the right number of rowCount");
         rows = table.rows();
         QVERIFY2(rows == 1,"rowCount did not return the right number of rowCount");
         auto columns = table.columns() ;
@@ -36,6 +36,14 @@ For example in the ZoSupportLib project, the class ZoTable would have a test cla
         table.addRow(list);
     }
     
-   ** #include "testZoTable.moc"**
+    #include "testZoTable.moc"
         
-    **QTEST_MAIN(testZoTable)**
+    QTEST_MAIN(testZoTable)
+
+There are a number of requirements to the test code as outlined below:
+1. The class must be a child of Object
+1. The entire class should be in one .cpp file and not use a .h file (at least for now)
+1. The tests to be run should be declared in the private slots section
+1. QVERIFY2 is preferred on QVERIFY so a meaningful message can be given
+1. The class must near the very end include the MetaObject file (.moc) for itself
+1. The final line should be the QTEST_MAIN macro, passing in the name of the class  
