@@ -16,6 +16,6 @@
 - Debugging Output Stream see https://doc.qt.io/qt-6/qdebug.html
 
 # Testing Qt Programs
-- Overview
+- Overview: https://doc.qt.io/qt-6/qtest-overview.html
 - How we are testing Qt code.
 - Updates to the CMakeList.txt
