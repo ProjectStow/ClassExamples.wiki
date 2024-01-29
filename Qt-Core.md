@@ -17,5 +17,5 @@
 
 # Testing Qt Programs
 - Overview: https://doc.qt.io/qt-6/qtest-overview.html
-- How we are testing Qt code.
+- How we are testing Qt code. [Qt Core](Qt-Core)
 - Updates to the CMakeList.txt
