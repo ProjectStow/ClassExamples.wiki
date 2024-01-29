@@ -14,3 +14,8 @@
 - Views: https://doc.qt.io/qtcreator/creator-debug-mode.html
 - Breakpoints: https://doc.qt.io/qtcreator/creator-breakpoints-view.html
 - Debugging Output Stream see https://doc.qt.io/qt-6/qdebug.html
+
+# Testing Qt Programs
+- Overview
+- How we are testing Qt code.
+- Updates to the CMakeList.txt
