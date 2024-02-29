@@ -8,6 +8,7 @@ Generally each class to be tested should have a corresponding test class in that
 
 For example in the ZoSupportLib project, the class ZoTable would have a test class called test/testZoTable.cpp. The following is basic example
 
+    #include <QTest>
 
     class testZoTable: public QObject
     {
